@@ -129,7 +129,7 @@ export default function Index() {
 
   const form = (
     <View style={s.form}>
-      <Text style={s.judul}>Katalog Kopi Aceh</Text>
+      <Text style={s.judul}>Katalog Kopi Aceh (Edisi Kelas)</Text>
       {pesan !== "" && <Text style={s.pesan}>{pesan}</Text>}
       <TextInput
         style={s.input}
